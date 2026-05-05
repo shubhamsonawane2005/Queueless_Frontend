@@ -1,0 +1,21 @@
+{
+  "name": "QueueLess Institutional",
+  "short_name": "QueueLess",
+  "description": "Premium Virtual Queue Management for Banking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#002C5F",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

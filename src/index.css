@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-bank-primary: #DC2626;
+  /* Vibrant Red */
+  --color-bank-secondary: #991B1B;
+  /* Darker Red */
+  --color-bank-bg: #FFFFFF;
+  /* White */
+  --color-bank-glass: rgba(220, 38, 38, 0.05);
+}
+
+:root {
+  --bank-primary: #DC2626;
+  --bank-secondary: #991B1B;
+  --bank-white: #FFFFFF;
+  --bank-dark: #0f172a;
+}
+
+body {
+  @apply bg-white text-slate-900 overflow-x-hidden;
+  font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(220, 38, 38, 0.1);
+}
+
+.glass-primary {
+  background: rgba(220, 38, 38, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(220, 38, 38, 0.2);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Custom Animations */
+@keyframes pulsate {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pulsate {
+  animation: pulsate 2s infinite ease-in-out;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
